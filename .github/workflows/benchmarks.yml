@@ -32,7 +32,7 @@ jobs:
       - name: Build the benchmark target(s)
         run: just bench-build
       - name: Run the benchmarks
-        uses: CodSpeedHQ/action@4296e51e7041e24dadb86d1d6e8b9320d223dbe8 # v5.0.3
+        uses: CodSpeedHQ/action@b1f28b5eccf7cb5bfe6a2a89cb3053eb67f1150c # v5.8.0
         with:
           mode: simulation,memory
           run: cargo codspeed run --bench compare --bench normalizer

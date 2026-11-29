@@ -5,10 +5,13 @@ edition = "2024"
 rust-version = "1.91"
 description = "Natural ordering for Rust"
 readme = "README.md"
-homepage = "https://github.com/MuntasirSZN/fast-natord"
 repository = "https://github.com/MuntasirSZN/fast-natord"
 license = "MIT"
 keywords = ["natural", "order", "sort"]
+
+[features]
+default = []
+normalize = ["dep:simd-normalizer"]
 
 [[bench]]
 harness = false
@@ -34,24 +37,20 @@ path = "benches/valgrind_normalizer.rs"
 simd-normalizer = { version = "0.1", default-features = false, features = ["alloc"], optional = true }
 
 [target.'cfg(any(target_arch = "aarch64", target_arch = "x86_64"))'.dependencies]
-cpufeatures = "0.3.0"
+cpufeatures = "0.3.1"
 
 [target."cfg(kani_ra)".dev-dependencies]
 kani = { git = "https://github.com/model-checking/kani" }
 
 [target.'cfg(not(any(target_os = "windows", target_arch = "wasm32")))'.dev-dependencies]
-gungraun = { version = "0.19.4", features = ["cachegrind"] }
+gungraun = { version = "0.20.1", features = ["cachegrind"] }
 
 [target.'cfg(not(target_arch = "wasm32"))'.dev-dependencies]
-divan = { package = "codspeed-divan-compat", version = "5" }
+divan = { package = "codspeed-divan-compat", version = "6" }
 proptest = "1"
 
 [target.'cfg(target_arch = "wasm32")'.dev-dependencies]
 wasm-bindgen-test = "0.3"
-
-[features]
-default = []
-normalize = ["dep:simd-normalizer"]
 
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ["cfg(kani)"] }
