@@ -37,7 +37,7 @@ path = "benches/valgrind_normalizer.rs"
 simd-normalizer = { version = "0.1", default-features = false, features = ["alloc"], optional = true }
 
 [target.'cfg(any(target_arch = "aarch64", target_arch = "x86_64"))'.dependencies]
-cpufeatures = "0.3.1"
+cpufeatures = "0.3.2"
 
 [target."cfg(kani_ra)".dev-dependencies]
 kani = { git = "https://github.com/model-checking/kani" }
