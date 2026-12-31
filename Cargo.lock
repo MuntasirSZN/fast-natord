@@ -546,7 +546,7 @@ dependencies = [
 [[package]]
 name = "kani"
 version = "0.69.0"
-source = "git+https://github.com/model-checking/kani#13557d09f7fcfbdcf905e86df632d2b9aa97168e"
+source = "git+https://github.com/model-checking/kani#b08ec60ca08cff33d1069ee76fd7557fbf3690dd"
 dependencies = [
  "kani_core",
  "kani_macros",
@@ -555,7 +555,7 @@ dependencies = [
 [[package]]
 name = "kani_core"
 version = "0.69.0"
-source = "git+https://github.com/model-checking/kani#13557d09f7fcfbdcf905e86df632d2b9aa97168e"
+source = "git+https://github.com/model-checking/kani#b08ec60ca08cff33d1069ee76fd7557fbf3690dd"
 dependencies = [
  "kani_macros",
 ]
@@ -563,7 +563,7 @@ dependencies = [
 [[package]]
 name = "kani_macros"
 version = "0.69.0"
-source = "git+https://github.com/model-checking/kani#13557d09f7fcfbdcf905e86df632d2b9aa97168e"
+source = "git+https://github.com/model-checking/kani#b08ec60ca08cff33d1069ee76fd7557fbf3690dd"
 dependencies = [
  "proc-macro2",
  "proc-macro2-diagnostics",
